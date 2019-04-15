@@ -13,7 +13,7 @@
 * 용어1
 * 용어2
   * 용어2-1
-#문서 링크
+# 문서 링크
 [Test] (https://github.com/dacksam/study)
 [미생성 문서](https://github.com/dacksam/study/wiki/미생성)
 미생성 문저2
