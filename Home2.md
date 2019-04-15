@@ -18,4 +18,4 @@
 
 [미생성 문서1](https://github.com/dacksam/study/wiki/미생성)
 
-미생성 문서2
+[[미생성 문서2]]
